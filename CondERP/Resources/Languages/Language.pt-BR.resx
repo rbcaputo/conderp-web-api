@@ -1,0 +1,288 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddressPatternError" xml:space="preserve">
+    <value>Entrada deve estar entre 1 e 50 caracteres e não deve conter símbolos.</value>
+  </data>
+  <data name="AmountMinMaxError" xml:space="preserve">
+    <value>Entrada deve estar entre 1 e 1000.</value>
+  </data>
+  <data name="BarcodePatternError" xml:space="preserve">
+    <value>Entrada deve estar entre 1 e 13 caracteres e não deve conter símbolos ou letras.</value>
+  </data>
+  <data name="CompanyNamePatternError" xml:space="preserve">
+    <value>Entrada deve estar entre 1 e 50 caracteres e não deve conter símbolos.</value>
+  </data>
+  <data name="DataNotFoundException" xml:space="preserve">
+    <value>Nenhum registro de tipo {0} com chave de consulta {1} encontrado.</value>
+  </data>
+  <data name="DataTypeError" xml:space="preserve">
+    <value>Entrada com tipo de dado inválido.</value>
+  </data>
+  <data name="EmptyQueryResult" xml:space="preserve">
+    <value>Consulta por {0} com chave {1} retornou vazia.</value>
+  </data>
+  <data name="EntityDeleteSuccess" xml:space="preserve">
+    <value>{0} com código identificador {1} removido com sucesso.</value>
+  </data>
+  <data name="EntityPostSuccess" xml:space="preserve">
+    <value>{0} com código identificador {1} adicionado com sucesso.</value>
+  </data>
+  <data name="EntityPutSuccess" xml:space="preserve">
+    <value>{0} com código identificador {1} atualizado com sucesso.</value>
+  </data>
+  <data name="EntityTypeBuy" xml:space="preserve">
+    <value>Ordem de Compra</value>
+  </data>
+  <data name="EntityTypeCustomer" xml:space="preserve">
+    <value>Cliente</value>
+  </data>
+  <data name="EntityTypeProduct" xml:space="preserve">
+    <value>Produto</value>
+  </data>
+  <data name="EntityTypeProduction" xml:space="preserve">
+    <value>Ordem de Produção</value>
+  </data>
+  <data name="EntityTypeSupplier" xml:space="preserve">
+    <value>Fornecedor</value>
+  </data>
+  <data name="EntityTypeOrganic" xml:space="preserve">
+    <value>Orgânico</value>
+  </data>
+  <data name="EntityTypeUser" xml:space="preserve">
+    <value>Usuário</value>
+  </data>
+  <data name="InvalidProductType" xml:space="preserve">
+    <value>Tipo de Produto inválido.</value>
+  </data>
+  <data name="IllegalSubtractionException" xml:space="preserve">
+    <value>Quantidade ({0}) não pode exceder a quantidade de Suprimento Fonte ({1}).</value>
+  </data>
+  <data name="InvalidOrganicType" xml:space="preserve">
+    <value>Tipo de Orgânico inválido.</value>
+  </data>
+  <data name="NotesMaxLengthError" xml:space="preserve">
+    <value>Entrada não deve exceder 255 caracteres.</value>
+  </data>
+  <data name="NumberPatternError" xml:space="preserve">
+    <value>Entrada não deve exceder 5 dígitos.</value>
+  </data>
+  <data name="PastDateError" xml:space="preserve">
+    <value>Data não deve estar no passado.</value>
+  </data>
+  <data name="PatternError" xml:space="preserve">
+    <value>Entrada com formato inválido.</value>
+  </data>
+  <data name="PersonNamePatternError" xml:space="preserve">
+    <value>Entrada deve estar entre 10 e 50 caracteres não deve conter símbolos ou dígitos.</value>
+  </data>
+  <data name="ProductionOrderRelationshipError" xml:space="preserve">
+    <value>Ordem de Produção deve conter apenas informações de Orgânico ou Produto processado.</value>
+  </data>
+  <data name="ProductionOrderTypeRelationshipError" xml:space="preserve">
+    <value>Ordem de Produção de tipo {0} deve conter apenas informações de {0} processado.</value>
+  </data>
+  <data name="ProductRelationshipError" xml:space="preserve">
+    <value>Produto deve conter Suprimento Fonte.</value>
+  </data>
+  <data name="PublicIdPatternError" xml:space="preserve">
+    <value>Entrada não deve exceder 15 caracteres ou conter símbolos.</value>
+  </data>
+  <data name="RequiredError" xml:space="preserve">
+    <value>Entrada obrigatória.</value>
+  </data>
+  <data name="RequiredSupplySupplierError" xml:space="preserve">
+    <value>Suprimento de tipo {0} deve conter Fornecedor.</value>
+  </data>
+  <data name="StorageCodePatternError" xml:space="preserve">
+    <value>Entrada não deve exceder 6 caracteres ou conter símbolos.</value>
+  </data>
+  <data name="SupplyTypeNotAllowedException" xml:space="preserve">
+    <value>Tipo de Suprimento não permitido.</value>
+  </data>
+  <data name="SupplyTypeFruit" xml:space="preserve">
+    <value>Fruta</value>
+  </data>
+  <data name="SupplyTypePackage" xml:space="preserve">
+    <value>Embalagem</value>
+  </data>
+  <data name="SupplyTypePurePulp" xml:space="preserve">
+    <value>Polpa Pura</value>
+  </data>
+  <data name="SupplyTypeRawPulp" xml:space="preserve">
+    <value>Polpa Integral</value>
+  </data>
+  <data name="UnexpectedException" xml:space="preserve">
+    <value>Erro inesperado durante a operação, tente novamente mais tarde ou contate o suporte.</value>
+  </data>
+  <data name="InvalidQueryKey" xml:space="preserve">
+    <value>Chave de consulta {0} inválida.</value>
+  </data>
+  <data name="DuplicateEntityException" xml:space="preserve">
+    <value>Registro de tipo {0} e {1} {2} já existe com código idenficador {3}.</value>
+  </data>
+  <data name="EmptyParameterlessQueryResult" xml:space="preserve">
+    <value>Nenhum(a) {0} para exibir.</value>
+  </data>
+  <data name="PropertyNameCnpj" xml:space="preserve">
+    <value>Cnpj</value>
+  </data>
+  <data name="EntityTypeSale" xml:space="preserve">
+    <value>Ordem de Venda</value>
+  </data>
+  <data name="RequiredRelationshipError" xml:space="preserve">
+    <value>Relação obrigatória entre entidades faltante.</value>
+  </data>
+  <data name="InvalidRelationshipError" xml:space="preserve">
+    <value>Relação inválida entre entidades.</value>
+  </data>
+  <data name="EntityTypePackaging" xml:space="preserve">
+    <value>Embalagem</value>
+  </data>
+  <data name="IvalidModelState" xml:space="preserve">
+    <value>Dado(s) inválido(s) no formulário.</value>
+  </data>
+  <data name="UnauthorizedAccessException" xml:space="preserve">
+    <value>Senha inválida.</value>
+  </data>
+  <data name="InvalidTokenClaimValue" xml:space="preserve">
+    <value>Valor inválido na claim {0} do token.</value>
+  </data>
+  <data name="InvalidPasswordException" xml:space="preserve">
+    <value>Senha inválida.</value>
+  </data>
+  <data name="EntityPostNotification" xml:space="preserve">
+    <value>{0} com código identificador {1} adicionado(a) ao fluxo de trabalho.</value>
+  </data>
+  <data name="EntityPutNotification" xml:space="preserve">
+    <value>{0} com código identificador {1} atualizado(a) no fluxo de trabalho.</value>
+  </data>
+  <data name="EntityDeleteNotification" xml:space="preserve">
+    <value>{0} com código identificador {1} removido(a) do fluxo de trabalho.</value>
+  </data>
+  <data name="EntityTypeNotification" xml:space="preserve">
+    <value>Notificação</value>
+  </data>
+  <data name="InvalidUsernameException" xml:space="preserve">
+    <value>Usuário inválido.</value>
+  </data>
+  <data name="SameUserRemoveException" xml:space="preserve">
+    <value>Usuário não pode ser removido.</value>
+  </data>
+</root>

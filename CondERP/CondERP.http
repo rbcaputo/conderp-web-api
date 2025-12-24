@@ -1,0 +1,6 @@
+@CondERP_HostAddress = http://localhost:5072
+
+GET {{CondERP_HostAddress}}/conderp/
+Accept: application/json
+
+###
